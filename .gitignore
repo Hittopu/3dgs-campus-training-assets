@@ -1,0 +1,13 @@
+outputs/
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.splat
+*.ply
+*.ckpt
+*.pt
+*.pth
+*.npz
+.DS_Store
+__pycache__/
